@@ -1,0 +1,34 @@
+{
+    "display_name": "coated",
+    "model": {
+        "path": "minecraft:models/item/apple.json",
+        "color_provider": "[material.color]"
+    },
+    "ability_context": [
+        {
+            "id": "more_apples:eat",
+            "type": "miapi:eat",
+            "data": {
+                "nutrition": 0,
+                "saturation": "1 + [material.density]",
+                "cooldown": 0,
+                "eat_ticks": "40 - [material.mining_speed] + [material.hardness]",
+                "durability": 1
+            }
+        }
+    ],
+    "enchantments": {
+        "allowed": [
+            "minecraft:enchantments/unbreaking"
+        ]
+    },
+    "allowed_slot": [
+        "apple"
+    ],
+    "allowed_material": {
+        "allowedMaterials": [
+            "coating"
+        ],
+        "cost": 8
+    }
+}

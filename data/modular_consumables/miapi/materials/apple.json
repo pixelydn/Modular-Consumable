@@ -1,0 +1,32 @@
+{
+    "key": "minecraft:apple",
+    "icon": {
+        "type": "item",
+        "item": "minecraft:apple"
+    },
+    "translation":"item.minecraft.apple",
+    "groups": [
+        "apple"
+    ],
+    "color": "C7372F",
+    "color_palette": {
+        "type": "image_generated_item",
+        "item": "minecraft:apple"
+    },
+    "ability_context": {
+        "eat": {
+            "nutrition": 4,
+            "saturation": 4,
+            "cooldown": 0,
+            "eat_ticks": 32,
+            "durability": 1,
+            "alwaysEdible": false
+        }
+    },
+    "items": [
+        {
+            "item": "minecraft:apple",
+            "value": 1.0
+        }
+    ]
+}

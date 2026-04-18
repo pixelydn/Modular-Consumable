@@ -1,0 +1,5 @@
+{
+    "module": "modular_consumables:apples/base",
+    "translation": "item.minecraft.apple",
+    "priority": -51
+}

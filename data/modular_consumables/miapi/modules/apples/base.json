@@ -1,0 +1,36 @@
+{
+    "model": {
+        "path": "minecraft:models/item/apple.json"
+    },
+    "slots": {
+        "coated": {
+            "allowed": [
+                "coating"
+            ]
+        }
+    },
+    "ability_context": [
+        {
+            "id": "more_apples:eat",
+            "type": "miapi:eat",
+            "data": {
+                "nutrition": 4,
+                "saturation": 4,
+                "cooldown": 0,
+                "eat_ticks": 32,
+                "durability": 0,
+                "alwaysEdible": false
+            }
+        }
+    ],
+    "allowed_material": {
+        "allowedMaterials": [
+            "apple"
+        ],
+        "cost": 1
+    },
+    "module_tags": [
+        "apple"
+    ],
+    "item_id": "miapi:modular_stackable_item"
+}
