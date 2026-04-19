@@ -5,7 +5,7 @@
     "slots": {
         "coated": {
             "allowed": [
-                "metal"
+                "coated"
             ]
         }
     },
@@ -25,7 +25,7 @@
         ],
         "cost": 1
     },
-    "module_tags": [
+    "module_tag": [
         "apple"
     ],
     "item_id": "miapi:modular_stackable_item"
