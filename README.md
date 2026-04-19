@@ -1,4 +1,4 @@
-# Mythical Modular
+# Modular Consumables
 A [MIAPI](https://modrinth.com/mod/modular-item-api) addons adding consumable items (food).
 I did this a while back for an older MIAPI version, refreshing the code right now.
 
