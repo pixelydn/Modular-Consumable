@@ -5,24 +5,20 @@
     "slots": {
         "coated": {
             "allowed": [
-                "coating"
+                "metal"
             ]
         }
     },
-    "ability_context": [
-        {
-            "id": "more_apples:eat",
-            "type": "miapi:eat",
-            "data": {
-                "nutrition": 4,
-                "saturation": 4,
-                "cooldown": 0,
-                "eat_ticks": 32,
-                "durability": 0,
-                "alwaysEdible": false
-            }
+    "ability_context": {
+        "eat": {
+            "nutrition": 4,
+            "saturation": 4,
+            "cooldown": 0,
+            "eat_ticks": 32,
+            "durability": 0,
+            "alwaysEdible": false
         }
-    ],
+    },
     "allowed_material": {
         "allowedMaterials": [
             "apple"

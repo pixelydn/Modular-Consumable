@@ -5,33 +5,29 @@
     ],
     "properties": {
         "coated": {
-            "ability_context": [
-                {
-                    "id": "more_apples:eat",
-                    "type": "miapi:eat",
-                    "data": {
-                        "alwaysEdible": true,
-                        "effects": [
-                            {
-                                "effect": {
-                                    "id": "minecraft:regeneration",
-                                    "amplifier": 1,
-                                    "duration": 100
-                                },
-                                "probability": 1.0
+            "ability_context": {
+                "eat": {
+                    "alwaysEdible": true,
+                    "effects": [
+                        {
+                            "effect": {
+                                "id": "minecraft:regeneration",
+                                "amplifier": 1,
+                                "duration": 100
                             },
-                            {
-                                "effect": {
-                                    "id": "minecraft:absorption",
-                                    "amplifier": 0,
-                                    "duration": 2400
-                                },
-                                "probability": 1.0
-                            }
-                        ]
-                    }
+                            "probability": 1.0
+                        },
+                        {
+                            "effect": {
+                                "id": "minecraft:absorption",
+                                "amplifier": 0,
+                                "duration": 2400
+                            },
+                            "probability": 1.0
+                        }
+                    ]
                 }
-            ]
+            }
         }
     }
 }
